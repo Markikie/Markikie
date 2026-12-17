@@ -1,52 +1,28 @@
-<h1 align="center">Hi there 👋 I'm Fern ☕</h1>
+# Hi, I'm Fern 👋
 
-<p align="center">
-  <em>Software developer who loves creating useful tools and learning new technologies</em>
-</p>
+**Backend / Full Stack Developer**
 
----
+I enjoy building useful applications, solving problems, and continuously learning new technologies.
 
-### 🌱 About Me
-- 🚀 Currently learning **Next.js**, **Golang**, and more about **React & TypeScript**  
-- 📂 Check out my projects: [Portfolio](https://portfolio-sudawan-s-projects.vercel.app/)  
-- 📫 Reach me at **sudawanb23@outlook.co.th**  
-- 📖 Fun fact: I’m a **bookworm**  
+### About Me
 
----
+- 💻 Building web applications with modern technologies
+- 🌱 Currently exploring Go, Next.js, and backend development
+- 📚 Passionate about learning and understanding how things work
+- ☕ Coffee lover & bookworm
 
-### 🔗 Connect with Me
-<p align="left">
-  <a href="https://github.com/Markikie">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:sudawanb23@outlook.co.th">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/sudawan-boontub/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+### Tech Stack
 
----
+**Languages:** TypeScript, JavaScript, Go
 
-### 🛠️ Languages & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,go,html,css,tailwind,mysql,postgres,mongodb,docker,git,github,vscode&perline=8" />
-</p>
+**Frontend:** React, Next.js, Tailwind CSS
 
----
+**Backend:** Node.js, Express, ElysiaJS
 
-### 📊 GitHub Stats
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Markikie&show_icons=true&theme=radical" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Markikie&layout=compact&theme=radical" />
-</p>
+**Database:** PostgreSQL, MySQL, MongoDB
 
----
+**Tools:** Docker, Git, GitHub
 
-### 🚀 Streak & Contributions
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Markikie&theme=radical" />
-</p>
+### Connect
 
----
+[GitHub](https://github.com/Markikie) · [LinkedIn](https://www.linkedin.com/in/sudawan-boontub/) · [Portfolio](https://portfolio-sudawan-s-projects.vercel.app/) · [Email](mailto:sudawanb23@outlook.co.th)
